@@ -1,0 +1,28 @@
+{
+  "name": "facturacion-jwt",
+  "version": "1.0.0",
+  "description": "Proyecto de facturacion en JavaScript y HTML con autenticacion JWT.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=24.17.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "facturacion",
+    "jwt",
+    "html",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^8.6.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^8.5.1",
+    "mysql2": "^2.3.3"
+  }
+}

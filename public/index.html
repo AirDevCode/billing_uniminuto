@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Facturacion</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hero">
+        <p class="eyebrow">Facturacion con JWT</p>
+        <h1>Administra ventas, clientes y productos desde una interfaz simple.</h1>
+        <p class="lead">
+          Este demo usa la estructura de <code>billing_bd.sql</code> y autentica usuarios
+          contra la tabla <code>clients</code> con <code>jsonwebtoken</code>.
+        </p>
+      </section>
+
+      <section class="panel" id="login-panel">
+        <h2>Iniciar sesion</h2>
+        <form id="login-form">
+          <label>
+            Email
+            <input type="email" id="email" placeholder="manu@gmail.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="password" placeholder="ManuGi31" required />
+          </label>
+          <button type="submit">Entrar</button>
+        </form>
+        <p class="hint">Prueba con un usuario del dump, por ejemplo: manu@gmail.com / ManuGi31</p>
+      </section>
+
+      <section class="panel hidden" id="dashboard">
+        <div class="dashboard-header">
+          <div>
+            <h2>Panel de facturacion</h2>
+            <p id="welcome"></p>
+          </div>
+          <button id="logout" class="secondary">Cerrar sesion</button>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Productos</h3>
+            <div id="products"></div>
+          </article>
+
+          <article class="card">
+            <h3>Crear factura</h3>
+            <form id="sale-form">
+              <label>
+                Producto
+                <select id="product-select" required></select>
+              </label>
+              <label>
+                Cantidad
+                <input type="number" id="quantity" min="1" value="1" required />
+              </label>
+              <button type="button" id="add-item" class="secondary">Agregar item</button>
+              <div id="cart"></div>
+              <button type="submit">Guardar factura</button>
+            </form>
+          </article>
+        </div>
+
+        <article class="card">
+          <h3>Facturas recientes</h3>
+          <div id="sales"></div>
+        </article>
+      </section>
+    </main>
+
+    <div id="toast" class="toast"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
