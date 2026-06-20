@@ -29,4 +29,4 @@ Este proyecto toma como base el esquema de [billing_bd.sql](/Users/isabelrojas/D
 
 ## Nota
 
-La tabla `clients` del dump guarda passwords en texto plano. Para respetar el esquema original, el login compara directamente ese valor. Si quieres, en el siguiente paso puedo ayudarte a conectarlo a MySQL real y migrarlo a passwords hasheadas con `bcrypt`.
+La tabla `clients` del dump guarda passwords en texto plano. Para respetar el esquema original, el login compara directamente ese valor. 
